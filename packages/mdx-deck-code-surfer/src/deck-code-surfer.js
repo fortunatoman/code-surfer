@@ -15,6 +15,10 @@ export default withDeck(
         document.body.removeEventListener("keydown", this.handleKeyDown);
       }
 
+      shouldComponentUpdate() {
+        return this.props.deck.index === this.props.slide.index;
+      }
+
       handleKeyDown = e => {
         if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
         if (this.props.deck.index !== this.props.slide.index) return;
