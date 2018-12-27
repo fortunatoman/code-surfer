@@ -6,7 +6,7 @@
   "author": "pomber",
   "repository": "pomber/code-surfer",
   "main": "dist/index.js",
-  "module": "dist/parser.esm.js",
+  "module": "dist/step-parser.esm.js",
   "typings": "dist/index.d.ts",
   "files": [
     "dist"
