@@ -25,7 +25,8 @@ const theme: CodeSurferTheme = {
         }
       },
       title: {
-        backgroundColor: "background"
+        backgroundColor: "background",
+        color: "text"
       },
       subtitle: {
         color: "#d6deeb",
