@@ -17,17 +17,16 @@
   },
   "scripts": {
     "start": "tsdx watch",
-    "build": "tsdx build && tsdx build -i src/standalone/code-surfer.tsx --name standalone --format esm",
-    "start:standalone": "tsdx watch -i src/standalone/code-surfer.tsx --name standalone --format esm",
+    "build": "tsdx build",
     "test": "cross-env CI=1 tsdx test --env=jsdom",
-    "test:watch": "tsdx test --env=jsdom",
-    "demo": "mdx-deck examples/basic/deck.mdx"
+    "test:watch": "tsdx test --env=jsdom"
   },
   "peerDependencies": {
     "mdx-deck": "3.0.8",
     "react": "^16.8.0"
   },
   "dependencies": {
+    "@code-surfer/standalone": "*",
     "@types/theme-ui": "^0.2.0",
     "array.prototype.flat": "^1.2.1",
     "diff": "^4.0.1",
